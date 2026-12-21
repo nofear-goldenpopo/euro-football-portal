@@ -1,8 +1,7 @@
 {
-  "updated_at": "2026-12-21T00:39:28.600291+00:00",
+  "updated_at": "2026-12-21T06:20:25.915108+00:00",
   "translation_version": "football-ja-v8",
   "entity_cache": {
-    "LA Galaxy": "ロサンゼルス・ギャラクシー",
     "San Diego FC": "",
     "The LA Galaxy": "",
     "Chucky' Lozano": "",
@@ -3001,7 +3000,8 @@
     "Copa Libertadores": "コパ・リベルタドーレス",
     "River Plate": "",
     "Now Santiago Espíndola": "",
-    "Los Millonarios": ""
+    "Los Millonarios": "",
+    "Joe Root's": ""
   },
   "items": [
     {
@@ -3845,6 +3845,34 @@
       "translation_version": "football-ja-v8"
     },
     {
+      "title": "今年の F1 ドライバーとチームボスは誰ですか?",
+      "summary": "フォーミュラ1 のもう1 年は完了し、もう1 つの世界チャンピオンが王冠されていますが、2026 年に残りのドライバーが亡くなりましたか?",
+      "title_original": "Who are pundits' F1 driver and team boss of the year?",
+      "summary_original": "Another year of Formula 1 is complete and another world champion has been crowned, but which drivers stood out from the rest in 2026?",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/f1/news/12040/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate",
+      "published": "Mon, 21 Dec 2026 06:00:00 GMT",
+      "category": "other",
+      "type": "other",
+      "label": "その他",
+      "featured": false,
+      "translation_version": "football-ja-v8"
+    },
+    {
+      "title": "イギリス選手採点対 SA:ルートはトップマークを獲得し、トライベはデビューに輝きます",
+      "summary": "イングランドは、ヨハネスブルグで不断のパフォーマンスを発揮し、トップランクを獲得しました。世界のテストチーム Joe Root's218 が勝ち取ると3 つのマッチシリーズで1-0 リードを取る。ほかに感銘を受けたキャプテン自身も?",
+      "title_original": "England player ratings vs SA: Root earns top marks, Tribe shines on debut",
+      "summary_original": "England produced a near faultless performance in Johannesburg to topple the top-ranked Test team in the world as Joe Root's side won by 218 runs to take a 1-0 lead in the three-match series. As well as the captain himself, who else impressed?",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/cricket/news/12040/13626123/england-player-ratings-for-first-test-vs-south-africa-joe-root-earns-full-marks-but-concerns-over-harry-brooks-form",
+      "published": "Mon, 21 Dec 2026 06:00:00 GMT",
+      "category": "other",
+      "type": "other",
+      "label": "その他",
+      "featured": false,
+      "translation_version": "football-ja-v8"
+    },
+    {
       "title": "ペーパー: 去るチエサリヴァプール、トルコ スイッチのための Richarlison セット",
       "summary": "月曜日の新聞から噂を移籍するトップストーリー...",
       "title_original": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
@@ -3873,10 +3901,10 @@
       "translation_version": "football-ja-v8"
     },
     {
-      "title": "ポッチは「災害の3 分の1」と言いますアルテタ fumes でマンチェスター・ユナイテッドペナルティ",
-      "summary": "Mauricio Pochettino「災害」と言われているマンチェスター・ユナイテッド最下3 位 - 20 位で一人で聞かせてください - 彼の側は足の足にあるの恥ずかしがり屋に直面しているようにプレミアリーグテーブルクリスマス.",
+      "title": "ポッチは「災害の3 分の底」と言うアルテタ fumes でマンチェスター・ユナイテッドペナルティ",
+      "summary": "Mauricio Pochettino「災害」と言われるマンチェスター・ユナイテッド最下3 位 - 20 位で一人で聞かせてください - 彼の側は足の足にあるの恥ずかしがり屋に直面しているようにプレミアリーグテーブルクリスマス.",
       "title_original": "Poch says 'bottom three a disaster' as Arteta fumes at Man Utd penalty",
-      "summary_original": "Mauricio Pochettino has said it's a \"disaster\" that Manchester United are in the bottom three - let alone in 20th place - as his side faces the embarrassment of being at the foot of the Premier League table on Christmas Day.",
+      "summary_original": "Mauricio Pochettino said it's a \"disaster\" that Manchester United are in the bottom three - let alone in 20th place - as his side faces the embarrassment of being at the foot of the Premier League table on Christmas Day.",
       "source": "Sky Sports Football",
       "url": "https://www.skysports.com/football/news/12040/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty",
       "published": "Sun, 20 Dec 2026 19:49:00 GMT",
@@ -4041,9 +4069,9 @@
       "translation_version": "football-ja-v8"
     },
     {
-      "title": "ブライトンスラッシュイプスウィッチ O'Neil の圧力を増加させるために",
+      "title": "ブライトンスラッシュイプスウィッチ O'Neil's tenure を終了",
       "summary": "イプスウィッチ'4-0 損失ブライトン証明される Gary O'Neil's 彼が敗北した後、町上司として充電で最終的なゲーム。",
-      "title_original": "Brighton thrash Ipswich to increase pressure on O'Neil",
+      "title_original": "Brighton thrash Ipswich to end O'Neil's tenure",
       "summary_original": "Ipswich's 4-0 loss at Brighton proved to be Gary O'Neil's final game in charge as Town boss after he was sacked just hours following the defeat.",
       "source": "Sky Sports Football",
       "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
@@ -4069,6 +4097,20 @@
       "translation_version": "football-ja-v8"
     },
     {
+      "title": "12 月21 日 - オープンドア20 の1Sky Sports Advent Calendar",
+      "summary": "It's December21st、21 の最初のドアの背後にあるもの Sky Sports Advent Calendar?",
+      "title_original": "December 21st - Open door twenty one of the Sky Sports Advent Calendar",
+      "summary_original": "It's December 21st, what's behind the twenty first door of the Sky Sports Advent Calendar?",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/watch/video/13624833/ssn-advent-calendar-day-21-digi",
+      "published": "Mon, 21 Dec 2026 05:00:00 GMT",
+      "category": "other",
+      "type": "other",
+      "label": "その他",
+      "featured": false,
+      "translation_version": "football-ja-v8"
+    },
+    {
       "title": "Greaves は、Little winds として、Epic のコールバックをアレクサンドラ・パレス",
       "summary": "Beau Greaves 第三ラウンドに達するために異常なカムバックを生成ワールド・チャンピオンシップ (ダーツ), として Luke Littler アレクサンドラで風を吹くクリスタル・パレス.",
       "title_original": "Greaves delivers epic comeback as Littler breezes through at Ally Pally",
@@ -4076,48 +4118,6 @@
       "source": "Sky Sports Football",
       "url": "https://www.skysports.com/darts/news/12040/13626166/world-darts-championship-beau-greaves-delivers-epic-comeback-win-as-luke-littler-breezes-through-at-alexandra-palace",
       "published": "Sun, 20 Dec 2026 21:50:00 GMT",
-      "category": "other",
-      "type": "other",
-      "label": "その他",
-      "featured": false,
-      "translation_version": "football-ja-v8"
-    },
-    {
-      "title": "Dominant Littler 第二ギヤの Sevada の脇にブラシをかけて下さい",
-      "summary": "ハイライトワールド・チャンピオンシップ (ダーツ)第2 ラウンドの試合間の試合 Luke Littler そして、Adam Sevada.",
-      "title_original": "Dominant Littler brushes aside Sevada in second gear",
-      "summary_original": "Highlights of the World Darts Championship second round match between Luke Littler and Adam Sevada.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/watch/video/13626324/luke-littler-vs-adam-sevada-world-darts-championship-highlights",
-      "published": "Sun, 20 Dec 2026 22:02:00 GMT",
-      "category": "other",
-      "type": "other",
-      "label": "その他",
-      "featured": false,
-      "translation_version": "football-ja-v8"
-    },
-    {
-      "title": "「ウォークオンは GUFF!」 リトルは、彼は Sevada ウィンで「cocky」を得ました",
-      "summary": "Luke Littler 身に着けることに反映される Jamie O'Hara ウォークオンのマスクと彼は彼の上の彼の 3-0 の勝利に焦点のビットを失ったと述べた Adam Sevada.",
-      "title_original": "'The walk-on was GUFF!' Littler admits he got 'cocky' in Sevada win",
-      "summary_original": "Luke Littler reflected on wearing a Jamie O'Hara mask for his walk-on and said he lost a bit of focus in his 3-0 victory over Adam Sevada.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/watch/video/13626322/the-walk-on-was-guff-luke-littler-admits-he-got-cocky-in-adam-sevada-win",
-      "published": "Sun, 20 Dec 2026 21:57:00 GMT",
-      "category": "other",
-      "type": "other",
-      "label": "その他",
-      "featured": false,
-      "translation_version": "football-ja-v8"
-    },
-    {
-      "title": "Greaves は信じられないほどのカムバックを生成し、歴史を築きますアレクサンドラ・パレスクラシック",
-      "summary": "ハイライトワールド・チャンピオンシップ (ダーツ)第2 ラウンドの試合間の試合 Beau Greaves そして、Gabriel Clemens.",
-      "title_original": "Greaves produces incredible comeback to make history in Ally Pally classic",
-      "summary_original": "Highlights of the World Darts Championship second round match between Beau Greaves and Gabriel Clemens.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/watch/video/13626313/beau-greaves-vs-gabriel-clemens-world-darts-championship-highlights",
-      "published": "Sun, 20 Dec 2026 21:35:00 GMT",
       "category": "other",
       "type": "other",
       "label": "その他",
