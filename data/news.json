@@ -1,8 +1,7 @@
 {
-  "updated_at": "2026-12-24T20:53:03.355623+00:00",
+  "updated_at": "2026-12-25T01:00:29.051771+00:00",
   "translation_version": "football-ja-v8",
   "entity_cache": {
-    "Rory Smith": "",
     "James Tarkowski's": "",
     "Keith Andrews": "",
     "Keane Lewis-Potter": "",
@@ -3001,9 +3000,24 @@
     "Grand Slams": "グランドスラム",
     "Kyle Sinckler": "",
     "England's Rugby World Cup": "",
-    "Disciplined England": ""
+    "Disciplined England": "",
+    "Manchester City's": ""
   },
   "items": [
+    {
+      "title": "2027 年にサッカーの勝者と敗者になる人は誰ですか? BBC スポーツ予測",
+      "summary": "BBC スポーツは、このシーズンの大きな勝者と敗者になることを予測しますプレミアリーグ、WSL、ヨーロッパおよび Women's World Cup.",
+      "title_original": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "summary_original": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 23:02:45 GMT",
+      "category": "epl",
+      "type": "epl",
+      "label": "プレミア",
+      "featured": false,
+      "translation_version": "football-ja-v8"
+    },
     {
       "title": "イングランドをそのまま残せるイプスウィッチオフ",
       "summary": "Anthony Barry 彼が新しいものになるために話した後、イングランドのアシスタントマネージャーとして残りますイプスウィッチ・タウンヘッドコーチは終了いたしました。",
@@ -3145,20 +3159,6 @@
       "translation_version": "football-ja-v8"
     },
     {
-      "title": "「私のための右の場所」 - ウィンガーガスサマは拡張しますレンジャーズ宿泊約款",
-      "summary": "Djeidi Gassama 新規契約締結レンジャーズ2030 年の夏まで Ibrox でウィンガーを保ちます。",
-      "title_original": "'Right place for me' - winger Gassama extends Rangers stay",
-      "summary_original": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 10:04:16 GMT",
-      "category": "transfer",
-      "type": "transfer",
-      "label": "移籍",
-      "featured": false,
-      "translation_version": "football-ja-v8"
-    },
-    {
       "title": "あなたは私たちのメガサッカーのニックネームクイズを打つだろうか?",
       "summary": "獲得を問い合わせ Red Devils あなたの聖人から? あなたのロビンからあなたの魔女はどうですか?",
       "title_original": "Will you beat our mega football nicknames quiz?",
@@ -3183,6 +3183,20 @@
       "category": "other",
       "type": "other",
       "label": "その他",
+      "featured": false,
+      "translation_version": "football-ja-v8"
+    },
+    {
+      "title": "「私のための右の場所」 - ウィンガーガスサマは拡張しますレンジャーズ宿泊約款",
+      "summary": "Djeidi Gassama 新規契約締結レンジャーズ2030 年の夏まで Ibrox でウィンガーを保ちます。",
+      "title_original": "'Right place for me' - winger Gassama extends Rangers stay",
+      "summary_original": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 10:04:16 GMT",
+      "category": "transfer",
+      "type": "transfer",
+      "label": "移籍",
       "featured": false,
       "translation_version": "football-ja-v8"
     },
@@ -3240,20 +3254,6 @@
       "type": "epl",
       "label": "プレミア",
       "featured": true,
-      "translation_version": "football-ja-v8"
-    },
-    {
-      "title": "ハーフウェイポイントで Ballon d'Or のコンテンツに誰がいますか?",
-      "summary": "季節を過ぎても、2027 Ballon d で走っている人もいるのではないでしょうか。Or. BBC Sport コンテンダーを見る",
-      "title_original": "Who is in Ballon d'Or contention at halfway point?",
-      "summary_original": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 17:45:27 GMT",
-      "category": "other",
-      "type": "other",
-      "label": "その他",
-      "featured": false,
       "translation_version": "football-ja-v8"
     },
     {
@@ -3369,6 +3369,20 @@
       "translation_version": "football-ja-v8"
     },
     {
+      "title": "ハーフウェイポイントで Ballon d'Or のコンテンツに誰がいますか?",
+      "summary": "季節を過ぎても、2027 Ballon d で走っている人もいるのではないでしょうか。Or. BBC Sport コンテンダーを見る",
+      "title_original": "Who is in Ballon d'Or contention at halfway point?",
+      "summary_original": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 17:45:27 GMT",
+      "category": "other",
+      "type": "other",
+      "label": "その他",
+      "featured": false,
+      "translation_version": "football-ja-v8"
+    },
+    {
       "title": "ボルトンのディフェンダー テイラーはラップと満たされた",
       "summary": "Defender Richard Taylor 調査が続く間、26 はクラブによって中断されました。",
       "title_original": "Bolton defender Taylor charged with rape",
@@ -3408,20 +3422,6 @@
       "type": "seriea",
       "label": "セリエA",
       "featured": true,
-      "translation_version": "football-ja-v8"
-    },
-    {
-      "title": "サンダーランドの Brobbey は '重要な' 傷害の setback に苦しむ",
-      "summary": "サンダーランドマネージャー Regis le Bris 言う 前 Brian Brobbey アクションへの復帰を遅らせる「重要な」新しい怪我に苦しんでいる。",
-      "title_original": "Sunderland's Brobbey suffers 'significant' injury setback",
-      "summary_original": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 15:53:52 GMT",
-      "category": "other",
-      "type": "other",
-      "label": "その他",
-      "featured": false,
       "translation_version": "football-ja-v8"
     },
     {
