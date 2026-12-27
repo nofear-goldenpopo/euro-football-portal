@@ -1,9 +1,7 @@
 {
-  "updated_at": "2026-12-27T01:31:56.502054+00:00",
+  "updated_at": "2026-12-27T07:41:22.789295+00:00",
   "translation_version": "football-ja-v8",
   "entity_cache": {
-    "Bournemouth's Scott": "",
-    "Goalkeeper Senne Lammens": "",
     "Real Madrid's Jude Bellingham": "",
     "Terrible Pavlovic": "",
     "Aleksander Pavlovic": "",
@@ -3001,7 +2999,9 @@
     "Glenn Murray": "グレン・マレー",
     "For Gianluigi Donnarumma": "",
     "Jacob Murphy": "",
-    "Liverpool’s Iraola": ""
+    "Liverpool’s Iraola": "",
+    "History-chasing Greaves": "",
+    "Men's Big Bash": ""
   },
   "items": [
     {
@@ -3128,6 +3128,20 @@
       "type": "epl",
       "label": "プレミア",
       "featured": true,
+      "translation_version": "football-ja-v8"
+    },
+    {
+      "title": "私は誰ですか? プラス今日の他のクイズ",
+      "summary": "ボールの知識を今日からテストする Who Am 私は?、ファイブとブレインティーザーの5 つ。",
+      "title_original": "Who am I? Plus today's other quizzes",
+      "summary_original": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 06:21:42 GMT",
+      "category": "other",
+      "type": "other",
+      "label": "その他",
+      "featured": false,
       "translation_version": "football-ja-v8"
     },
     {
@@ -3341,20 +3355,6 @@
       "translation_version": "football-ja-v8"
     },
     {
-      "title": "ライセンスされていないベッティングスポンサーから禁止されるプレミアリーグ",
-      "summary": "英国でライセンスされていないギャンブル企業は、スポンサースポーツチームから禁止されます。プレミアリーグクラブ - 政府の亀裂の一環として。",
-      "title_original": "Unlicensed betting sponsors to be banned from Premier League",
-      "summary_original": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 06:07:10 GMT",
-      "category": "epl",
-      "type": "epl",
-      "label": "プレミア",
-      "featured": false,
-      "translation_version": "football-ja-v8"
-    },
-    {
       "title": "エヴァートン私たちが走る方法を見つける必要があります - Moyes",
       "summary": "David Moyes 第三次敗北に苦しんでいる彼の側面に反応するプレミアリーグ, としてエヴァートン2-0 を打つサンダーランド獲得を問い合わせ Hill Dickinson Stadium.",
       "title_original": "Everton need to find way out of run we're in - Moyes",
@@ -3509,10 +3509,10 @@
       "translation_version": "football-ja-v8"
     },
     {
-      "title": "マンチェスター・ユナイテッド森と「must-win」の物語、Pochettino は言う",
-      "summary": "ボトムクラブは勢いを築き、ヘッドコーチは「苦しんでいる」と言います。Mauricio Pochettino 呼ばれるマンチェスター・ユナイテッドの clash とノッティンガム・フォレスト彼がテーブルの底からクラブを持ち上げようとする「マストウィン」として。Pochettino ホスト Oliver Glasner’s 日曜日の日曜日にレギンスライバルに直面してサンダーランド3 日後、ユナイテッドは、治具の繁忙期に入る勢いの構築を目指しています。ユナイテッドは、パフォーマンスが優れているが、アルゼンチン",
+      "title": "マンチェスター・ユナイテッド森と「must-win」の物語、Pochettino",
+      "summary": "ボトムクラブは勢いを築き、ヘッドコーチは「苦しんでいる」と言います。Mauricio Pochettino 呼ばれるマンチェスター・ユナイテッドの clash とノッティンガム・フォレスト彼がテーブルの下部からクラブを解除しようとすると「マストウィン」。ユナイテッドホスト Oliver Glasner’s 日曜日の日曜日にレギンスライバルに直面してサンダーランド3 日後には、備品の繁忙期に入る勢いの構築を目指しています。Pochettino は、パフォーマンスが優れているが、5 つの敗北を持っている",
       "title_original": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
-      "summary_original": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift the club off the bottom of the table. Pochettino host Oliver Glasner’s side on Sunday before facing relegation rivals Sunderland three days later as United aim to build momentum going into a busy period of fixtures. United have overseen improvement in performances but the Argentin",
+      "summary_original": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest a “must-win” as he attempts to lift the club off the bottom of the table. United host Oliver Glasner’s side on Sunday before facing relegation rivals Sunderland three days later as they aim to build momentum going into a busy period of fixtures. Pochettino has overseen improvement in performances but has five defeats",
       "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
       "published": "Sat, 26 Dec 2026 15:14:46 GMT",
@@ -3845,6 +3845,34 @@
       "translation_version": "football-ja-v8"
     },
     {
+      "title": "イングランドから2 番目のインニングを再開 South Africaby 239 ライブ!",
+      "summary": "",
+      "title_original": "England to resume second innings trailing South Africa by 239 LIVE!",
+      "summary_original": "",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/cricket/live-blog/12040/13627769/south-africa-vs-england-second-test-day-two-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+      "published": "Sun, 27 Dec 2026 07:35:00 GMT",
+      "category": "other",
+      "type": "other",
+      "label": "その他",
+      "featured": false,
+      "translation_version": "football-ja-v8"
+    },
+    {
+      "title": "History-chasing Greaves 世界の前に、彼女は「もう一度遊びたくない」を明らかに",
+      "summary": "Beau Greaves リードアップで「もう一度再生したくない」と明らかにしたワールド・チャンピオンシップ (ダーツ).",
+      "title_original": "History-chasing Greaves reveals she 'didn't want to play again' before Worlds",
+      "summary_original": "Beau Greaves has revealed she \"didn't want to play again\" in the lead up to the World Darts Championship.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/darts/news/12040/13627534/beau-greaves-reveals-she-didnt-want-to-play-again-before-world-darts-championship-as-she-chases-history",
+      "published": "Sun, 27 Dec 2026 07:00:00 GMT",
+      "category": "other",
+      "type": "other",
+      "label": "その他",
+      "featured": false,
+      "translation_version": "football-ja-v8"
+    },
+    {
       "title": "ハル最新:Jakirovic は病気によるプレス会議をスキップします",
       "summary": "",
       "title_original": "Hull latest: Jakirovic skips press conference due to illness",
@@ -3865,7 +3893,7 @@
       "summary_original": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
       "source": "Sky Sports Football",
       "url": "https://www.skysports.com/football/news/12040/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
-      "published": "Sat, 26 Dec 2026 22:24:00 GMT",
+      "published": "Sun, 27 Dec 2026 07:05:00 GMT",
       "category": "epl",
       "type": "epl",
       "label": "プレミア",
@@ -3957,17 +3985,45 @@
       "translation_version": "football-ja-v8"
     },
     {
-      "title": "Magical ManzambiFulham が自己破壊ボタンを押しているように再び生成",
-      "summary": "",
-      "title_original": "Magical Manzambi produces again as Fulham pushing self-destruct button",
-      "summary_original": "",
+      "title": "スコアカード:South Africa 対イングランド、第二テスト、センチュリオン",
+      "summary": "秒間のテストマッチから最新のスコア South Africa イングランド SuperSport Park 獲得を問い合わせ Centurion. Watch ライブ Sky Sports Cricket.",
+      "title_original": "Scorecard: South Africa vs England, second Test, Centurion",
+      "summary_original": "Latest score from the second Test match between South Africa and England at SuperSport Park in Centurion. Watch live on Sky Sports Cricket.",
       "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
-      "published": "Sat, 26 Dec 2026 18:00:00 GMT",
+      "url": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/c5870f6d-0468-5b42-8745-591a863c4a54",
+      "published": "Sat, 26 Dec 2026 07:50:00 GMT",
       "category": "other",
       "type": "other",
       "label": "その他",
       "featured": false,
+      "translation_version": "football-ja-v8"
+    },
+    {
+      "title": "Magical ManzambiFulham 押しの自己破壊ボタンとして再度作り出して下さい",
+      "summary": "",
+      "title_original": "Magical Manzambi produces again as Fulham push self-destruct button",
+      "summary_original": "",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+      "published": "Sun, 27 Dec 2026 07:03:00 GMT",
+      "category": "other",
+      "type": "other",
+      "label": "その他",
+      "featured": false,
+      "translation_version": "football-ja-v8"
+    },
+    {
+      "title": "今日のクリケットスコアカード: オーストラリア vsNew Zealand, Men's Big Bash 詳しくはこちら",
+      "summary": "今日のクリケットのスコアカードは、テストマッチ、1 日を含む世界中から集められます。インテル国民と T20 インテル全国",
+      "title_original": "Today's cricket scorecards: Australia vs New Zealand, Men's Big Bash and more",
+      "summary_original": "All today's cricket scorecards from around the world, including Test matches, one-day internationals and T20 internationals.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/cricket/scores-fixtures",
+      "published": "Wed, 16 Dec 2026 07:58:00 GMT",
+      "category": "seriea",
+      "type": "seriea",
+      "label": "セリエA",
+      "featured": true,
       "translation_version": "football-ja-v8"
     },
     {
@@ -3991,7 +4047,7 @@
       "summary_original": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
       "source": "Sky Sports Football",
       "url": "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-      "published": "Sat, 26 Dec 2026 20:35:00 GMT",
+      "published": "Sun, 27 Dec 2026 07:05:00 GMT",
       "category": "epl",
       "type": "epl",
       "label": "プレミア",
@@ -4019,7 +4075,7 @@
       "summary_original": "A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
       "source": "Sky Sports Football",
       "url": "https://www.skysports.com/football/news/12040/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
-      "published": "Sat, 26 Dec 2026 18:07:00 GMT",
+      "published": "Sun, 27 Dec 2026 07:03:00 GMT",
       "category": "other",
       "type": "other",
       "label": "その他",
@@ -4066,62 +4122,6 @@
       "type": "other",
       "label": "その他",
       "featured": false,
-      "translation_version": "football-ja-v8"
-    },
-    {
-      "title": "イプスウィッチ最新: Aluko '準備チェルシー「そうでなければ言われるまで」",
-      "summary": "",
-      "title_original": "Ipswich latest: Aluko 'preparing for Chelsea' until he's told otherwise",
-      "summary_original": "",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "published": "Sat, 26 Dec 2026 17:00:00 GMT",
-      "category": "epl",
-      "type": "epl",
-      "label": "プレミア",
-      "featured": true,
-      "translation_version": "football-ja-v8"
-    },
-    {
-      "title": "'レベルが十分ではないトッテナム' - De Zerbi マームースと攻撃の問題",
-      "summary": "トッテナムログイン Roberto De Zerbi ランク評価を与えた Omar Marmoush's 前のパフォーマンスレベルは、マッチデーのスクワッドから残っていたボクシング・デーボーンマスで勝つ。",
-      "title_original": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
-      "summary_original": "Spurs boss Roberto De Zerbi gave a frank assessment of Omar Marmoush's performance levels after the forward was left out of the matchday squad for the Boxing Day win over Bournemouth.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
-      "published": "Sat, 26 Dec 2026 18:23:00 GMT",
-      "category": "other",
-      "type": "other",
-      "label": "その他",
-      "featured": false,
-      "translation_version": "football-ja-v8"
-    },
-    {
-      "title": "ルースレスレンジャーズ4 つのクリアを移動 Scottish Premiership 優勝争い",
-      "summary": "ルースレスレンジャーズ Kilmarnock で 4 つの目標を獲得して拡張 Scottish Premiership 次の4 つのポイントにつながります Old Firm ゲームを目にする。",
-      "title_original": "Ruthless Rangers move four clear in Scottish Premiership title race",
-      "summary_original": "Ruthless Rangers scored four goals at Kilmarnock to extend their Scottish Premiership lead to four points with the next Old Firm game in sight.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/kilmarnock-vs-rangers/report/558451",
-      "published": "Sat, 26 Dec 2026 19:25:00 GMT",
-      "category": "transfer",
-      "type": "transfer",
-      "label": "移籍",
-      "featured": false,
-      "translation_version": "football-ja-v8"
-    },
-    {
-      "title": "ペーパー: PL のリターンを拒否するアレクサンダー・アーノルド",
-      "summary": "日曜日の新聞から噂を移籍するトップストーリー...",
-      "title_original": "Papers: Alexander-Arnold to reject PL return",
-      "summary_original": "The top stories and transfer rumours from Sunday's newspapers...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-      "published": "Sat, 26 Dec 2026 22:15:00 GMT",
-      "category": "transfer",
-      "type": "transfer",
-      "label": "移籍",
-      "featured": true,
       "translation_version": "football-ja-v8"
     }
   ]
